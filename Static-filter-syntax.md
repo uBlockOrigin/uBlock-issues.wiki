@@ -1328,8 +1328,6 @@ uBO can transparently convert and use the AG [CSS injection rules](https://kb.ad
 
 Styling filters frequently get used to foil anti-blocker mechanisms on web pages. To benefit from this, you may want to enable [AG's filter lists](https://kb.adguard.com/en/general/adguard-ad-filters) on the [3rd-party filters pane](./Dashboard:-3rd-party-filters).
 
-Related: [AdGuard - CSS rules](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-css-rules)
-
 ***
 
 #### `subject:remove-attr(arg)`, `subject:remove-class(arg)`
