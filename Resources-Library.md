@@ -63,6 +63,8 @@
 - [prevent-window-open](#prevent-window-openjs-) _(nowoif / no-window-open-if / window.open-defuser)_
 - [trusted-prune-inbound-object](#trusted-prune-inbound-objectjs-) [Trusted]
 - [trusted-prune-outbound-object](#trusted-prune-outbound-objectjs-) [Trusted]
+- [edit-object-on-getter](#edit-object-on-getterjs-)
+- [edit-object-on-setter](#edit-object-on-setterjs-)
 - [json-prune](#json-prunejs-)
 - [json-prune-fetch-response](#json-prune-fetch-responsejs-)
 - [json-prune-xhr-response](#json-prune-xhr-responsejs-)
@@ -492,7 +494,6 @@ call but do not modify caller's instance of the object:
 Also see: 
 - [AdGuard `trusted-prune-inbound-object`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-trusted-scriptlets.md#trusted-prune-inbound-object)
 
-
 ***
 
 ### trusted-prune-outbound-object.js [↪](https://github.com/gorhill/uBlock/blob/66e3a1ad47162a89709e99072e5eaecdd83cb633/assets/resources/scriptlets.js#L4713)
@@ -518,6 +519,25 @@ The scriptlets `json-prune` and `evaldata-prune` essentially
 perform the same function, and will eventually be rewritten to
 internally delegate to generic `trusted-prune-outbound-object`.
 
+***
+
+### edit-object-on-getter.js [↪](https://github.com/gorhill/uBlock/blob/99e622831b5fdd746996334d2108a45f65aeb1e6/src/js/resources/json-edit.js#L465)
+
+New in [1.71.1b8](https://github.com/gorhill/uBlock/releases/tag/1.71.1b8).
+
+Also has `trusted-` variant.
+
+[Documentation to be completed]
+
+***
+
+### edit-object-on-setter.js [↪](https://github.com/gorhill/uBlock/blob/99e622831b5fdd746996334d2108a45f65aeb1e6/src/js/resources/json-edit.js#L568)
+
+New in [1.71.1b8](https://github.com/gorhill/uBlock/releases/tag/1.71.1b8).
+
+Also has `trusted-` variant.
+
+[Documentation to be completed]
 
 ***
 
