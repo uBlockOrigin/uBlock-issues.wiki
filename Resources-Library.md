@@ -98,7 +98,7 @@
 - [nobab](#nobabjs-) <sup>_(BlockAdblock)_</sup>
 - [nobab2](#nobab2js-) <sup>_(BlockAdblock 4.2b)_</sup>
 - [nofab](#nofabjs-) <sup>_(FuckAdblock)_</sup>
-- [](#popadsjs-)
+- [popads](#popadsjs-)
 - [popads-dummy](#popads-dummyjs-)
 - [prebid-ads](#prebid-adsjs-)
 
