@@ -98,8 +98,8 @@
 - [nobab](#nobabjs-) <sup>_(BlockAdblock)_</sup>
 - [nobab2](#nobab2js-) <sup>_(BlockAdblock 4.2b)_</sup>
 - [nofab](#nofabjs-) <sup>_(FuckAdblock)_</sup>
+- [](#popadsjs-)
 - [popads-dummy](#popads-dummyjs-)
-- [popads](#popadsjs-)
 - [prebid-ads](#prebid-adsjs-)
 
 ***
@@ -2250,16 +2250,16 @@ Often used as redirect in network filters. TODO: copy to redirect?
 
 Also see: [AdGuard `prevent-fab-3.2.0`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-redirects.md#prevent-fab-3.2.0)
 
-### popads-dummy.js [↪](https://github.com/gorhill/uBlock/blob/a94df7f3b27080ae2dcb3b914ace39c0c294d2f6/src/web_accessible_resources/popads-dummy.js)
-Convenience, sets static properties (`PopAds`, `popns`)
-
-Also see: [AdGuard `set-popads-dummy`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-redirects.md#set-popads-dummy)
-
 ### popads.js /
 ### ~popads.net.js~ [↪](https://github.com/gorhill/uBlock/blob/a94df7f3b27080ae2dcb3b914ace39c0c294d2f6/src/web_accessible_resources/popads.js)
 Convenience, abort-on-property-write.js (`PopAds`, `popns`), _throws_ "`magic`"
 
 Also see: [AdGuard `prevent-popads-net`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-redirects.md#prevent-popads-net)
+
+### popads-dummy.js [↪](https://github.com/gorhill/uBlock/blob/a94df7f3b27080ae2dcb3b914ace39c0c294d2f6/src/web_accessible_resources/popads-dummy.js)
+Convenience, sets static properties (`PopAds`, `popns`)
+
+Also see: [AdGuard `set-popads-dummy`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-redirects.md#set-popads-dummy)
 
 ### prebid-ads.js [↪](https://github.com/gorhill/uBlock/blob/master/src/web_accessible_resources/prebid-ads.js)
 New in 1.41.0
