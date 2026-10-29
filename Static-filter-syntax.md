@@ -71,7 +71,7 @@ The pre-parsing directives execute before a list's content is parsed and influen
 
 The `!#include` directive allows importing another filter list in place of where the directive appears. The purpose is to allow filter list maintainers to create filters specific to uBO while keeping their list compatible with other blockers. Other blockers will ignore the `!#include` directive because it will be seen as a comment and thus discarded. uBO will attempt to load the resource found at `[file name]` (the sub-list) and load its content into the current list.
 
-The sub-list **must** be in the same directory as the main one. It is not allowed to load a sub-list located outside where the current one resides.
+The sub-list **must** be in the same directory (or sub-directory) as the main one. It is not allowed to load a sub-list located outside where the current one resides.
 
 Correct usage:
 - `!#include ublock-filters.txt`
