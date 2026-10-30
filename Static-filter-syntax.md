@@ -2,7 +2,7 @@ uBlock Origin (uBO) supports most of the EasyList filter syntax. You can refer t
 
 While uBO does not support some specific cases, it further extends the EasyList filter syntax, which also may share with AG's extended syntax. [Here](./Syntax-quirks) are the most surprising cases documented.
 
-Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d440b032681aa9952d593749b39efb), you can use regex-based values as target domain for static extended filters, see more [here](#hostname-regex).
+Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d440b032681aa9952d593749b39efb), you can use regex-based values as target domain for static extended filters. Starting with [1.64](https://github.com/gorhill/uBlock/commit/8b696a691a), path support as target option has been added (literal and regex). See more [here](#hostname-regex).
 
 - [Not supported](#not-supported)
 - [Pre-parsing directives](#pre-parsing-directives)
@@ -13,7 +13,7 @@ Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d44
         - [Narrowing options for network filters ↪](./Filter-Performance#narrowing-options-for-network-filters)
     - [Static extended filtering](#static-extended-filtering)
         - [Entity](#entity)
-        - [Hostname regex](#hostname-regex)
+        - [Hostname & path regex](#hostname--path-regex)
         - [Specific-generic](#specific-generic)
         - [Cosmetic filters](#cosmetic-filters)
             - [Procedural cosmetic filters ↪](./Procedural-cosmetic-filters)
@@ -1214,9 +1214,9 @@ Since the base domain name gets used to derive the name of the "entity", `google
 
 ***
 
-#### Hostname regex
+#### Hostname & path regex
 
-Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d440b032681aa9952d593749b39efb), you can use regex-based values as target domain (hostname) for static extended filters, works in base hostname, and also in filter options like: `domain=`, `to=` and `from=`. Examples of usage: 
+Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d440b032681aa9952d593749b39efb), you can use regex-based values as target domain (hostname) for static extended filters, works in base hostname, and also in filter options like: `domain=`, `to=` and `from=`. Starting with [1.64](https://github.com/gorhill/uBlock/commit/8b696a691a) the path suport has been added as target option (literal and regex), which allows to narrow down specific static extended filters to specific webpages on a given site. Examples of usage: 
 
 Solves: [regex-fied domain](https://github.com/uBlockOrigin/uBlock-issues/discussions/2234):
    - `/img[a-z]{3,5}\.buzz/##+js(nowoif)` - matches (example): `imgabcd.buzz`
@@ -1233,6 +1233,11 @@ Solves: [Hiding rules are unable to specify to only block on the core domain and
    - `/^(?:www\.)?example\.org$/##h1` - matches only `example.org` + `www.example.org` without subdomains
    - `/^example\.org$/,somesite.org,somesite2.*##h1` - can be combined with normal names and entities
    - `org,~/^example\.org$/##h1` - can be excluded (negated): matches `org` with all subdomains, without `example.org`, but still matches subdomains of `example.org` (for example `www.example.org`)
+
+Solves: [Wildcard path matching for scriptlet filters doesn't seem to work](https://github.com/uBlockOrigin/uBlock-issues/issues/4178):
+   - `example.com/toto##h1` - matches only `example.com/toto`
+   - `/example\.com\/toto\d+/#@#h1` - matches only `example.com/toto1234` and similar
+   - `/example\.com\/.*\/bar/##+js(rmnt, #text, examples)` - matches only `example.com/*/bar` where the wildcard means anything
 
 Use sparingly, when no other solution is practical from a maintenance point of view -- keeping in mind that uBO has to iterate through all the regex-based values, unlike plain hostname or entity-based values which are mere lookups.
 
