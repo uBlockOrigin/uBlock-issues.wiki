@@ -1194,7 +1194,7 @@ Static extended filters are all of these forms:
     [hostname(s)]##[expression]
     [hostname(s)]#@#[expression]
 
-The most common static extended filters are cosmetic filters, also known as "[element hiding filters](https://help.adblockplus.org/hc/en-us/articles/360062733293-How-to-write-filters#content-filters)" in ABP and "[cosmetic rules](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rule)" in AG.
+The most common static extended filters are cosmetic filters, also known as "element hiding filters", whose documentation links are here: [Adblock Plus](https://help.adblockplus.org/adblock-plus-help-center/how-to-write-filters#Element-hiding-filters), [AdGuard #1](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rule) & [AdGuard #2](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rules).
 
 ***
 
@@ -1269,7 +1269,7 @@ Specific-generic cosmetic filters will NOT become discarded when checking the "I
 
 ### Cosmetic filters
 
-For basic cosmetic filters you can refer to existing documentation from: Adblock Plus: "[element hiding filters](https://help.adblockplus.org/hc/en-us/articles/360062733293-How-to-write-filters#content-filters)", AdGuard: "[cosmetic rules](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rule)", uBO Reddit FAQ: "[How to manually write cosmetic filter](https://www.reddit.com/r/uBlockOrigin/wiki/index/#wiki_how_to_manually_write_cosmetic_filter)".
+For basic cosmetic filters you can refer to existing documentation from: [Adblock Plus](https://help.adblockplus.org/adblock-plus-help-center/how-to-write-filters#Element-hiding-filters), [AdGuard #1](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rule) & [AdGuard #2](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rules), uBO Reddit FAQ: "[How to manually write cosmetic filter](https://www.reddit.com/r/uBlockOrigin/wiki/index/#wiki_how_to_manually_write_cosmetic_filter)".
 
 #### Procedural cosmetic filters
 
