@@ -7,7 +7,6 @@
     - [Why don't you accept donations?](./Why-don't-you-accept-donations%3F)
 - Install from:
     - [Firefox Add-ons ↗︎](https://addons.mozilla.org/addon/ublock-origin/)
-    - [Chrome Web Store ↗︎](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
     - [Microsoft Edge Add-ons ↗︎](https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak)
     - [Opera Add-ons ↗︎](https://addons.opera.com/extensions/details/ublock/)
     - [Thunderbird Add-ons ↗︎](https://addons.thunderbird.net/thunderbird/addon/ublock-origin/)
