@@ -54,7 +54,7 @@ A change from the [commit message](https://github.com/gorhill/uBlock/commit/a71b
     - `yandex.ru##.serp-item:has(:scope .organic > .organic__subtitle > .label_color_yellow)` - `:scope` forces `.organic` to match inside `.serp-item` ([why `:scope` is needed](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll#javascript), [general `:scope` doc](https://developer.mozilla.org/en-US/docs/Web/CSS/:scope))
     - `strdef.world##div[style]:has(> a[href="https://www.streamdefence.com/index.php"])` - `>` forces `a` to be direct descendant of `div[style]`
 
-Modern versions of all major browsers support `:has()` natively, so the browser's native `:has()` should be more efficient than uBO's procedural `:has()`, which needs Javascript code to function. When using `:has()`, uBlock will try to automatically switch to the browser's native `:has()` if possible: a) if the browser supports it, and b) if the filter doesn't require converting to uBO's procedural filter. Otherwise, uBlock will fallback to its own procedural `:has()`.
+Modern versions of all major browsers support `:has()` natively, so the browser's native `:has()` should be more efficient than uBO's procedural `:has()`, which needs Javascript code to function. When using `:has()`, uBlock will try to automatically switch to the browser's native `:has()` if possible: a) if the browser supports it, and b) if the filter is compatible with the browser's native implementation (which means it doesn't require converting to uBO's procedural filter). Otherwise, uBlock will fallback to its own procedural `:has()`.
 
 See also:
 - [Procedural `:has` applies to multiple selectors; native `:has` only applies to the last one](https://github.com/uBlockOrigin/uBlock-issues/issues/2480)
