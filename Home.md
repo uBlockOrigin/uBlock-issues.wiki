@@ -57,18 +57,19 @@
 - [Few words about re-design of uBO's user interface](./Few-words-about-re‐design-of-uBO's-user-interface)
 - [Reference answers to various topics seen in the wild](./Reference-answers-to-various-topics-seen-in-the-wild)
    - [Counterpoints](./Counterarguments)
-- [Overview of uBlock's network filtering engine](./Overview-of-uBlock's-network-filtering-engine)
+- uBO's filtering process:
+    - [Overview of uBlock's network filtering engine](./Overview-of-uBlock's-network-filtering-engine)
     - [Overview of uBlock's network filtering engine: details](./Overview-of-uBlock's-network-filtering-engine:-details)
     - [Does uBlock Origin block ads or just hide them?](./Does-uBlock-Origin-block-ads-or-just-hide-them%3F)
     - [Doesn't uBlock Origin add overhead to page load?](./Doesn't-uBlock-Origin-add-overhead-to-page-load%3F)
     - [About "Why uBlock Origin works so much better than Pi‑hole does?"](./About-%E2%80%9CWhy-uBlock-Origin-works-so-much-better-than-Pi%E2%80%91hole-does%3F%E2%80%9D)
-- uBlock's blocking and protection effectiveness:
+- uBO's protection abilities:
     - [uBlock and others: Blocking ads, trackers, malwares](./uBlock-and-others:-Blocking-ads,-trackers,-malwares)
     - [About "This other extension reports more stuff blocked!"](./About-%22This-other-extension-reports-more-stuff-blocked!%22)
     - [About "uBlock is inferior in capabilities as a result of being lighter on the browser"](./About-%22uBlock-is-inferior-in-capabilities-as-a-result-of-being-lighter-on-the-browser%22)
     - [Does uBlock protect against fingerprinting?](./Does-uBO-protect-against-fingerprinting%3F)
     - [Does uBlock have parental control or password protection?](./Does-uBO-have-a-parental-control-or-password-protection%3F)
-- uBlock's resource usage and efficiency:
+- uBO's resource usage and efficiency:
     - [Memory footprint: what happens inside uBlock after installation](./Memory-footprint:-what-happens-inside-uBlock-after-installation)
     - [uBlock vs. ABP: efficiency compared](./uBlock-vs.-ABP:-efficiency-compared)
     - [Counterpoint: Who cares about efficiency, I have 8 GB RAM and|or a quad core CPU](./Who-cares-about-efficiency,-I-have-8-GB-RAM-and%7Cor-a-quad-core-CPU)
