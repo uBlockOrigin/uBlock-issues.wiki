@@ -52,3 +52,16 @@ uBlock most likely will work in Kiwi, but since Kiwi is not officially supported
 Since the deprecation of MV2, uBO has been Brave-hosted, which means Brave has been hosting uBO and few other MV2 extensions in its own repository:
 - https://brave.com/blog/brave-shields-manifest-v3/
 - https://github.com/uBlockOrigin/uBlock-issues/discussions/3821
+
+### Mobile
+
+The only mobile platform officially supported by uBO is Firefox Mobile:
+- https://github.com/uBlockOrigin/uBlock-issues/discussions/4193#discussioncomment-19453107
+- https://github.com/uBlockOrigin/uBlock-issues/issues/3531#issuecomment-2612349906
+- https://github.com/uBlockOrigin/uBlock-issues/issues/3478#issuecomment-2525365917
+- https://github.com/uBlockOrigin/uBlock-issues/issues/1890#issuecomment-998068582
+
+While uBO may run unofficially on other mobile browsers, there is no official support for them.
+
+
+
