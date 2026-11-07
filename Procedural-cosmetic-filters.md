@@ -4,7 +4,7 @@
 
 The concept of procedural cosmetic filtering was introduced with uBlock Origin (uBO) [version 1.8.0](https://github.com/gorhill/uBlock/releases/tag/1.8.0).
 
-The initial implementation was revised to allow chained/recursive use of the procedural operators with version [1.11.0](https://github.com/gorhill/uBlock/releases/tag/1.11.0)+. There is no limit on the number of operators chained, or the number of recursion level, aside common sense. Though, chaining to native CSS selector after procedural one was not supported before [1.17.5rc1](https://github.com/gorhill/uBlock/commit/8a88e9d93174badd6855c0e782737158c9ccd6f8).
+The initial implementation was revised to allow chained/recursive use of the procedural operators with version [1.11.0](https://github.com/gorhill/uBlock/releases/tag/1.11.0)+. There is no limit on the number of operators chained, or the number of recursion level, aside common sense. Though, chaining to native CSS selector after procedural one was not supported before [1.17.5rc1](https://github.com/gorhill/uBlock/commit/8a88e9d93174badd6855c0e782737158c9ccd6f8). 
 
 Only use procedural cosmetic filters when plain CSS selectors won't work, as they take longer to run.
 
@@ -36,6 +36,11 @@ be shown as invalid with this change. Read the commit message for more details.
    * When using quotes, instances of the same quote inside the argument must be escaped, i.e. `'this is a single quote: \''`, or `"this is a double quote: \""`, and instances of `\` must be escaped (as per AdGuard's documentation.
 A change from the [commit message](https://github.com/gorhill/uBlock/commit/a71b71e4c8a2037fc68970bc8912a76732edaade) is that escaping without quoting no longer does anything, so `##sidebar > div.side-content:has-text(Adoring Anya\'s twitter)` does not work anymore but `###sidebar > div.side-content:has-text(/Adoring Anya\'s twitter/)` would still work.
 
+1. Also keep in mind that usually pseudo-elements don't work in combination with procedural operators: 
+   - [Procedural filters no works with `:first-letter`/`::first-line` pseudo-elements](https://github.com/uBlockOrigin/uBlock-issues/issues/2090)
+   - [`::before` pseudo-element + procedural filters like `:has-text()` doesn't work](https://github.com/uBlockOrigin/uBlock-issues/issues/2786)
+   - [Can't combine procedural `:has-text()` and pseudo-element `::after`](https://github.com/uBlockOrigin/uBlock-issues/issues/4072)
+
 ## Cosmetic filter operators
 
 ### List of available operators
@@ -59,10 +64,12 @@ Modern versions of all major browsers support `:has()` natively, so the browser'
 Examples:
 - `example.com##body:has(>p)` - uBO will act as a pass-through, and the filter will be executed natively by the browser
 - `example.com##body:has(>p:has-text(This domain))` - uBO will convert the filter to its own procedural one because `:has-text()` is not a valid browser or CSS operator
+- the subdiscussion contains more details and examples: https://github.com/uBlockOrigin/uAssets/discussions/21166#discussioncomment-16020457
 
 See also:
 - [Procedural `:has` applies to multiple selectors; native `:has` only applies to the last one](https://github.com/uBlockOrigin/uBlock-issues/issues/2480)
 - [Nested procedural filtering into `:has()` did not work](https://github.com/uBlockOrigin/uBlock-issues/issues/2228)
+- [Is there any performance difference between `#?#:-abp-has()` and `#?#:has()` on browsers that support the has selector?](https://github.com/uBlockOrigin/uAssets/discussions/21166)
 - [`:upward()` vs `:has()`](./Filter-Performance#upward-vs-has)
 
 ***
@@ -80,6 +87,10 @@ empty string by just quoting the empty string ([new in 1.45.3b10](https://github
     - `example.com##body > div:last-of-type span:has-text(/^Promoted by/)`: starts with "Promoted by"
     - `example.com##body > div:last-of-type span:has-text(/^Promoted by/i)`: starts with "Promoted by", ignore case
     - `example.com##body > div:last-of-type span:has-text(Promoted by)`: contains "Promoted by" at any position
+
+- See also:
+   - [n00b needs help with a `:has-text()` filter: it works, but not if the keyword is at the beginning of the item](https://github.com/uBlockOrigin/uBlock-issues/discussions/3971)
+   - [`:has-text()` not allowed inside `:is()` or `:where()`](https://github.com/uBlockOrigin/uBlock-issues/issues/2349)
 
 ***
 
