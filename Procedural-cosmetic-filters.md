@@ -36,10 +36,11 @@ be shown as invalid with this change. Read the commit message for more details.
    * When using quotes, instances of the same quote inside the argument must be escaped, i.e. `'this is a single quote: \''`, or `"this is a double quote: \""`, and instances of `\` must be escaped (as per AdGuard's documentation.
 A change from the [commit message](https://github.com/gorhill/uBlock/commit/a71b71e4c8a2037fc68970bc8912a76732edaade) is that escaping without quoting no longer does anything, so `##sidebar > div.side-content:has-text(Adoring Anya\'s twitter)` does not work anymore but `###sidebar > div.side-content:has-text(/Adoring Anya\'s twitter/)` would still work.
 
-1. Also keep in mind that usually pseudo-elements don't work in combination with procedural operators: 
+1. Also keep in mind that usually pseudo-elements and pseudo-classes don't work in combination with procedural operators: 
    - [Procedural filters no works with `:first-letter`/`::first-line` pseudo-elements](https://github.com/uBlockOrigin/uBlock-issues/issues/2090)
    - [`::before` pseudo-element + procedural filters like `:has-text()` doesn't work](https://github.com/uBlockOrigin/uBlock-issues/issues/2786)
    - [Can't combine procedural `:has-text()` and pseudo-element `::after`](https://github.com/uBlockOrigin/uBlock-issues/issues/4072)
+   - [`:has-text()` not allowed inside `:is()` or `:where()`](https://github.com/uBlockOrigin/uBlock-issues/issues/2349)
 
 ## Cosmetic filter operators
 
@@ -90,7 +91,6 @@ empty string by just quoting the empty string ([new in 1.45.3b10](https://github
 
 - See also:
    - [n00b needs help with a `:has-text()` filter: it works, but not if the keyword is at the beginning of the item](https://github.com/uBlockOrigin/uBlock-issues/discussions/3971)
-   - [`:has-text()` not allowed inside `:is()` or `:where()`](https://github.com/uBlockOrigin/uBlock-issues/issues/2349)
 
 ***
 
