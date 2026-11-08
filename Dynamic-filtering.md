@@ -21,7 +21,7 @@ Documention:
 - [Rule precedence](./Dynamic-filtering:-precedence)
 - [Blocking modes](./Blocking-mode)
 
-Video:
-- [How to use uBlock Origin to protect your online privacy and security | uBlock Origin tutorial 2018](https://www.youtube.com/watch?v=2lisQQmWQkY) -- Note that this YouTube video was created in 2018 by [The Hated One](https://www.youtube.com/c/TheHatedOne) and may be outdated and not 100% accurate, but some information could still be relevant. It should NOT be used as a substitute for reading the documentation.
+Video tutorial (created in 2018 by a user and might be outdated and inaccurate, but some information could still be relevant):
+- [How to use uBlock Origin to protect your online privacy and security | uBlock Origin tutorial 2018](https://www.youtube.com/watch?v=2lisQQmWQkY)
 
 
