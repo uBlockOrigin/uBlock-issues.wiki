@@ -4,11 +4,16 @@
 
 Dynamic filtering in current uBlock Origin (uBO) versions can act as a complete replacement of "RequestPolicy"-like add-ons.
 
-Dynamic filtering is available to [advanced users](./Advanced-user-features) who are willing to: 
+> [!IMPORTANT]
+> Dynamic filtering is disabled by default but is available to [advanced users](./Advanced-user-features) who are willing to: 
+> 
+> 1. Fully read the documentation to understand the features, capabilities, and risks of dynamic filtering
+> 2. Accept the responsibility for any breakages that may occur when using dynamic filtering  
 
-1. Fully read the documentation to understand the features, capabilities, and risks of dynamic filtering
-2. Accept the responsibility for any breakages that may occur when using dynamic filtering  
-- Important: Do NOT open issues about breakages that are caused by dynamic filtering. Users are expected to troubleshoot issues themselves by using the [uBO logger](https://github.com/gorhill/uBlock/wiki/The-logger), viewing the page source, using the browser DevTools, inspecting scripts/resources, etc.
+> [!NOTE]
+> Do NOT open issues about breakages that are caused by dynamic filtering.  
+>  
+> Advanced users are expected to troubleshoot issues themselves by using the [uBO logger](https://github.com/gorhill/uBlock/wiki/The-logger), viewing the page source, using the browser DevTools, inspecting scripts/resources, etc.
 
 Documention:
 - [**Quick guide**](./Dynamic-filtering:-quick-guide)
