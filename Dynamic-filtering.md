@@ -8,7 +8,7 @@ Dynamic filtering is available to [advanced users](./Advanced-user-features) who
 
 1. Fully read the documentation to understand the features, capabilities, and risks of dynamic filtering
 2. Accept the responsibility for any breakages that may occur when using dynamic filtering  
-- Important: Do NOT open issues about breakages that are caused by dynamic filtering. Users are expected to troubleshoot issues themselves by using [uBO logger](https://github.com/gorhill/uBlock/wiki/The-logger), viewing the page source, using the browser DevTools, inspecting scripts/resources, etc.
+- Important: Do NOT open issues about breakages that are caused by dynamic filtering. Users are expected to troubleshoot issues themselves by using the [uBO logger](https://github.com/gorhill/uBlock/wiki/The-logger), viewing the page source, using the browser DevTools, inspecting scripts/resources, etc.
 
 Documention:
 - [**Quick guide**](./Dynamic-filtering:-quick-guide)
