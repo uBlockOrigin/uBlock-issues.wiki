@@ -9,5 +9,4 @@ Regardless of that, if you notice that the uBlock Wiki documentation lacks somet
 
 **Do not** report uBO's Wiki documentation related issues (including comments sections in the uBO's source code as well) in Issues (`https://github.com/uBlockOrigin/uBlock-issues/issues`) as it's reserved for issues related to uBlock Origin only, and not for documentation issues, see:
 - [uBlockOrigin/uBlock-issues/discussions/3209#discussioncomment-9111920](https://github.com/uBlockOrigin/uBlock-issues/discussions/3209#discussioncomment-9111920)
-- [uBlockOrigin/uBlock-issues/issues/3280#issuecomment-2193971914](https://github.com/uBlockOrigin/uBlock-issues/issues/3280#issuecomment-2193971914)
 - [uBlockOrigin/uBlock-issues/issues/4068](https://github.com/uBlockOrigin/uBlock-issues/issues/4068)
