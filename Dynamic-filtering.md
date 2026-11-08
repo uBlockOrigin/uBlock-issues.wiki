@@ -16,7 +16,7 @@ Dynamic filtering in current uBlock Origin (uBO) versions can act as a complete 
 > Advanced users are expected to troubleshoot issues themselves by using the [uBO logger](https://github.com/gorhill/uBlock/wiki/The-logger), viewing the page source, using the browser DevTools, inspecting scripts/resources, etc.
 
 Documention:
-- [**Quick guide**](./Dynamic-filtering:-quick-guide)
+- [Quick guide](./Dynamic-filtering:-quick-guide)
 - [Rule syntax](./Dynamic-filtering:-rule-syntax)
 - [Rule precedence](./Dynamic-filtering:-precedence)
 - [Blocking modes](./Blocking-mode)
