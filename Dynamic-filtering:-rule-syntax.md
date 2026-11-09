@@ -4,7 +4,7 @@
 
 ### Rule syntax
 
-A dynamic filtering rule is made of four components: a source, a destination, a request type, and then a keyword which tells what to do with a request which happens to match the three former components:
+Most dynamic filtering rules are made of four components: a source, a destination, a request type, and then a keyword which tells what to do with a request which happens to match the three former components:
 
     source destination type action
 
@@ -36,6 +36,25 @@ By default uBO also applies some special `behind-the-scene` scope rules:
 The type is the type of the fetched resource.
 
 A request can be blocked (`block`), allowed (`allow`), or ignored (`noop`). A `noop` rule will cause matching network requests to be ignored by the dynamic filtering engine, but those ignored network requests will still be subjected to static filtering (filter lists).
+
+#### Special-format rules
+
+When you click the uBlock shield, you're shown a popup with a power button icon, and below it a row containing 5 buttons. Clicking these 5 buttons generate dynamic rules that look like this:
+
+```
+no-popups: github.com true
+no-large-media: github.com true
+no-cosmetic-filtering: github.com true
+no-remote-fonts: github.com true
+no-scripting: github.com true
+```
+
+You can use rules like this to globally block remote fonts, javascript, etc. while using more specific rules to allow javascript (or whatever) on other sites:
+
+```
+no-scripting: * true
+no-scripting: app.notion.com false
+```
 
 ***
 
