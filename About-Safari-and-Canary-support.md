@@ -3,8 +3,6 @@ There was support for Safari in the past, several years ago, but not anymore, an
 - [Explanation of the state of uBlock Origin (and other blockers) for Safari](https://github.com/el1t/uBlock-Safari/issues/158)
 - [feature: maybe it's time to rethink the possibility of porting to Safari](https://github.com/uBlockOrigin/uBOL-home/issues/52)
 - [Safari Version](https://github.com/gorhill/uBlock/issues/1596)
-
-together with a big pile of unnecessary and redundant separate duplicate questions like this:
 - [Is there going to be a Safari version coming soon?](https://github.com/uBlockOrigin/uBlock-issues/discussions/3197)
 
 Hence there is no point in spamming the issue tracker by creating new separate duplicates over and over, discussion and sharing opinions should be continued in already existing main threads, new threads will be labeled as `invalid` or `duplicate` and closed.
@@ -30,6 +28,20 @@ Also there exists a big pile of invalid issues created over years by Canary user
 
 Hence there is no point in spamming the issue tracker by creating new invalid issues over and over, new threads will be labeled as `invalid` or `duplicate` and closed.
 
+### Mobile
+
+The only mobile platform that is officially supported by uBO is Firefox Mobile:
+- https://github.com/uBlockOrigin/uBlock-issues/discussions/4193#discussioncomment-19453107
+- https://github.com/uBlockOrigin/uBlock-issues/issues/3531#issuecomment-2612349906
+- https://github.com/uBlockOrigin/uBlock-issues/issues/3478#issuecomment-2525365917
+- https://github.com/uBlockOrigin/uBlock-issues/issues/1890#issuecomment-998068582
+
+### Brave
+
+Since the deprecation of MV2, uBO has been Brave-hosted, which means Brave has been hosting uBO and few other MV2 extensions in its own repository:
+- https://brave.com/blog/brave-shields-manifest-v3/
+- https://github.com/uBlockOrigin/uBlock-issues/discussions/3821
+
 ### Tor
 
 Since by default Tor browser runs in Private mode (Incognito), uBO requires a permission "Allow this extension to run in Private Windows" to be accepted, this permission can be accepted during uBO installation, or changed later in browser addons settings, see related links:
@@ -44,24 +56,10 @@ Since by default Tor browser runs in Private mode (Incognito), uBO requires a pe
 
 ### Kiwi
 
-uBO most likely will work in Kiwi, but since Kiwi is not officially supported some issues might occur, see related issues:
-- https://github.com/uBlockOrigin/uBlock-issues/issues?q=in%3Atitle+kiwi
+Kiwi is not supported. It disables ad blockers on pages, and it's implemented in a way which can be exploited by any page. It also lags with updates, exposing users to security issues. 
+- https://github.com/uBlockOrigin/uBlock-issues/issues/2791#issuecomment-1699419516
 
-### Brave
 
-Since the deprecation of MV2, uBO has been Brave-hosted, which means Brave has been hosting uBO and few other MV2 extensions in its own repository:
-- https://brave.com/blog/brave-shields-manifest-v3/
-- https://github.com/uBlockOrigin/uBlock-issues/discussions/3821
-
-### Mobile
-
-The only mobile platform officially supported by uBO is Firefox Mobile:
-- https://github.com/uBlockOrigin/uBlock-issues/discussions/4193#discussioncomment-19453107
-- https://github.com/uBlockOrigin/uBlock-issues/issues/3531#issuecomment-2612349906
-- https://github.com/uBlockOrigin/uBlock-issues/issues/3478#issuecomment-2525365917
-- https://github.com/uBlockOrigin/uBlock-issues/issues/1890#issuecomment-998068582
-
-While uBO may run unofficially on other mobile browsers, there is no official support for them.
 
 
 
