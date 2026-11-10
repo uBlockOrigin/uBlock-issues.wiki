@@ -31,7 +31,7 @@ This will enable filters on this page. It's the same as "My filters" entry on "F
 This will allow to use in "My filters", "Trusted filters", filters requiring trust, marked [in documentation](./Static-filter-syntax) as "Can only be used in a trusted-source origin".
 
 >[!CAUTION]
->These filters can directly execute code on web pages and make you harm.
+>These filters can directly execute code on web pages and cause you harm.
 
 ![My filters with trusted filters enabled](https://github.com/user-attachments/assets/0862dfbd-6609-4c58-ba91-1a01a88afc6a)
 
