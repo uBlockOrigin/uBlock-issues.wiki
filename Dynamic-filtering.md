@@ -4,6 +4,8 @@
 
 Dynamic filtering in current uBlock Origin (uBO) versions can act as a complete replacement of "RequestPolicy"-like add-ons.
 
+**Enable at your own risk.**
+
 > [!IMPORTANT]
 > Dynamic filtering is disabled by default but is available to [advanced users](./Advanced-user-features) who are expected to: 
 > 
