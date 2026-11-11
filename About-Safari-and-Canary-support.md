@@ -9,7 +9,7 @@ Hence there is no point in spamming the issue tracker by creating new separate d
 
 ### Canary
 
-Chrome/Edge Canary are not officially supported, due to too high likelihood of breakage ([example](https://github.com/uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037)). Use either beta or stable.
+Chrome/Edge Canary are NOT officially supported, due to too high likelihood of breakage ([example](https://github.com/uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037)). Use either beta or stable.
 
 Also there exists a big pile of invalid issues created over years by Canary users, many of them with an answer: "don't open issues with Canary":
 - (01.2016) [gorhill/uBlock/issues/1252#issuecomment-172654184](https://github.com/gorhill/uBlock/issues/1252#issuecomment-172654184)
@@ -54,9 +54,13 @@ Since by default Tor browser runs in Private mode (Incognito), uBO requires a pe
   - https://github.com/uBlockOrigin/uBlock-issues/issues?q=in%3Atitle+tor
   - https://github.com/gorhill/uBlock/issues?q=in%3Atitle+tor
 
+### IronFox
+
+IronFox includes their own customized version of uBO which is NOT supported by the uBO project. There have been many cases of site breakage and other issues caused by using IronFox.
+
 ### Kiwi
 
-Kiwi is not supported. It disables ad blockers on pages, and it's implemented in a way which can be exploited by any page. It also lags with updates, exposing users to security issues. 
+Kiwi is NOT supported. It disables ad blockers on pages, and it's implemented in a way which can be exploited by any page. It also lags with updates, exposing users to security issues. 
 - https://github.com/uBlockOrigin/uBlock-issues/issues/2791#issuecomment-1699419516
 
 
