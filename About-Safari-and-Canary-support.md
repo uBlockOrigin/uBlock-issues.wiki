@@ -42,6 +42,24 @@ Since the deprecation of MV2, uBO has been Brave-hosted, which means Brave has b
 - https://brave.com/blog/brave-shields-manifest-v3/
 - https://github.com/uBlockOrigin/uBlock-issues/discussions/3821
 
+### Edge iOS:
+
+Edge iOS is NOT supported:
+- https://github.com/uBlockOrigin/uAssets/issues/34781#issuecomment-6086126267
+
+### IronFox
+
+IronFox includes their own customized version of uBO which is NOT supported by the uBO project.
+
+### Helium
+
+Helium includes their own customized version of uBO which is NOT supported by the uBO project.
+
+### Kiwi
+
+Kiwi is NOT supported. It disables ad blockers on pages, and it's implemented in a way which can be exploited by any page. It also lags with updates, exposing users to security issues. 
+- https://github.com/uBlockOrigin/uBlock-issues/issues/2791#issuecomment-1699419516
+
 ### Tor
 
 Since by default Tor browser runs in Private mode (Incognito), uBO requires a permission "Allow this extension to run in Private Windows" to be accepted, this permission can be accepted during uBO installation, or changed later in browser addons settings, see related links:
@@ -53,15 +71,6 @@ Since by default Tor browser runs in Private mode (Incognito), uBO requires a pe
 - other uBO & Tor related issues:
   - https://github.com/uBlockOrigin/uBlock-issues/issues?q=in%3Atitle+tor
   - https://github.com/gorhill/uBlock/issues?q=in%3Atitle+tor
-
-### IronFox
-
-IronFox includes their own customized version of uBO which is NOT supported by the uBO project. There have been many cases of site breakage and other issues caused by using IronFox.
-
-### Kiwi
-
-Kiwi is NOT supported. It disables ad blockers on pages, and it's implemented in a way which can be exploited by any page. It also lags with updates, exposing users to security issues. 
-- https://github.com/uBlockOrigin/uBlock-issues/issues/2791#issuecomment-1699419516
 
 
 
