@@ -47,13 +47,13 @@ Since the deprecation of MV2, uBO has been Brave-hosted, which means Brave has b
 Edge iOS is NOT supported:
 - https://github.com/uBlockOrigin/uAssets/issues/34781#issuecomment-6086126267
 
-### IronFox
-
-IronFox includes their own customized version of uBO which is NOT supported by the uBO project.
-
 ### Helium
 
 Helium includes their own customized version of uBO which is NOT supported by the uBO project.
+
+### IronFox
+
+IronFox includes their own customized version of uBO which is NOT supported by the uBO project.
 
 ### Kiwi
 
