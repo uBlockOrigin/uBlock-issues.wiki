@@ -9,7 +9,7 @@ Hence there is no point in spamming the issue tracker by creating new separate d
 
 ### Canary
 
-Chrome/Edge Canary are NOT officially supported, due to too high likelihood of breakage ([example](https://github.com/uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037)). Use either beta or stable.
+Chrome/Edge Canary are not officially supported, due to too high likelihood of breakage ([example](https://github.com/uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037)). Use either beta or stable.
 
 Also there exists a big pile of invalid issues created over years by Canary users, many of them with an answer: "don't open issues with Canary":
 - (01.2016) [gorhill/uBlock/issues/1252#issuecomment-172654184](https://github.com/gorhill/uBlock/issues/1252#issuecomment-172654184)
@@ -36,28 +36,36 @@ The only mobile platform that is officially supported by uBO is Firefox Mobile:
 - https://github.com/uBlockOrigin/uBlock-issues/issues/3478#issuecomment-2525365917
 - https://github.com/uBlockOrigin/uBlock-issues/issues/1890#issuecomment-998068582
 
+### Arc
+
+Arc is not officially supported.
+
 ### Brave
 
 Since the deprecation of MV2, uBO has been Brave-hosted, which means Brave has been hosting uBO and few other MV2 extensions in its own repository:
 - https://brave.com/blog/brave-shields-manifest-v3/
 - https://github.com/uBlockOrigin/uBlock-issues/discussions/3821
 
+### Dia
+
+Dia is not officially supported.
+
 ### Edge iOS:
 
-Edge iOS is NOT supported:
+Edge iOS is not officially supported:
 - https://github.com/uBlockOrigin/uAssets/issues/34781#issuecomment-6086126267
 
 ### Helium
 
-Helium includes their own customized version of uBO which is NOT supported by the uBO project.
+Helium is not officially supported. Helium includes their own customized version of uBO which is not supported by the uBO project.
 
 ### IronFox
 
-IronFox includes their own customized version of uBO which is NOT supported by the uBO project.
+IronFox is not officially supported. IronFox includes their own customized version of uBO which is not supported by the uBO project.
 
 ### Kiwi
 
-Kiwi is NOT supported. It disables ad blockers on pages, and it's implemented in a way which can be exploited by any page. It also lags with updates, exposing users to security issues. 
+Kiwi is not officially supported. It disables ad blockers on pages, and it's implemented in a way which can be exploited by any page. It also lags with updates, exposing users to security issues. 
 - https://github.com/uBlockOrigin/uBlock-issues/issues/2791#issuecomment-1699419516
 
 ### Tor
