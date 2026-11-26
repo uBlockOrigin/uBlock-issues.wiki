@@ -38,7 +38,7 @@ The only mobile platform that is officially supported by uBO is Firefox Mobile:
 
 ### Arc
 
-Arc is not officially supported.
+Arc is not officially supported. Arc has stated it will be discontinued on December 22, 2026.
 
 ### Brave
 
