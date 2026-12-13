@@ -67,6 +67,7 @@ Hold the <kbd>Shift</kbd> key while clicking the "Open the logger" icon to toggl
 - [Pause the logger](#pause-the-logger)
 - [Filtering the logger output](#filtering-the-logger-output)
 - [Behind the scene network requests](./Behind-the-scene-network-requests)
+- [Show/hide console](#showhide-console)
 - [Verbose mode](#verbose-mode)
 - [Export dialog](#export-dialog)
 - [Settings dialog](#settings-dialog)
@@ -195,13 +196,18 @@ Examples:
 
 ***
 
+#### Show/hide console
+
+<img width="481" height="267" alt="Show/hide console icon" src="https://github.com/user-attachments/assets/0a71b9b8-49b6-4439-b5ed-e22ecdc59fa1" />
+
+Shows or hides the console.
+
 #### Verbose mode
 
-![speaker icon](https://github.com/uBlockOrigin/uBlock-issues/assets/886325/932d0dc6-3ca0-45a2-bb9e-13f993f481fa)
+<img width="481" height="90" alt="Speaker icon" src="https://github.com/user-attachments/assets/b873801c-3e57-4abc-8254-0801e10874e1" />
 
-Provide more information from injected scriptlets when available.
 
-***
+Provide more information from injected scriptlets in the console when available.
 
 #### Export dialog
 
