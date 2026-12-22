@@ -36,19 +36,13 @@ A [setting](./Dashboard:-Filter-lists#suspend-network-activity-until-all-filter-
 
 Also see related discussion: [Blocking "early" requests is not possible](https://github.com/gorhill/uBlock/issues/1327)
 
-### Pre-fetching
+### Delaratively-injected scriptlets
 
-Pre-fetching, disabled by default in uBO, is reliably prevented in Firefox, while this is not the case in Chromium-based browsers.
+Scriptlet filters are injected as declarative content scripts through Firefox-specific [`contentScripts` API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/contentScripts), such that there are no issues of race condition with a web page's own JavaScript.
 
-Chromium-based browsers give precedence to websites over user settings when it comes to deciding whether pre-fetching is disabled or not.
+### Native PSL API
 
-Reference: [Disable prefetching](./Dashboard:-Settings#disable-prefetching)
-
-### WebAssembly
-
-The Firefox version of uBO uses WebAssembly code for core filtering code paths. With Chromium-based browsers, this is not the case because this would require an extra permission in the extension manifest that could cause friction when publishing the extension in the Chrome Web Store.
-
-More Information: https://github.com/WebAssembly/content-security-policy/issues/7#issuecomment-441259729
+Firefox exposes [`publicSuffix` API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/publicSuffix) to MV2 extensions such that uBO can use this native API instead of its own [JS-based version](https://github.com/gorhill/publicsuffixlist.js). The [native API](https://searchfox.org/firefox-main/rev/58d2c916b7bc1944b9cf34f0d74ce909fbe73e65/toolkit/components/extensions/webidl-api/ExtensionPublicSuffix.cpp) also mean that uBO no longer needs to fetch the PSL list from remote server as the API guarantees always up to date results.
 
 ### Storage compression
 
